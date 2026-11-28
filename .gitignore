@@ -1,0 +1,20 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# data (tens of GB, re-created by the scripts) and training outputs
+data/
+runs/
+*.tar.gz
+*.pt
+
+# local check outputs
+*_check.csv
+results.csv
+
+# editor / OS
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
